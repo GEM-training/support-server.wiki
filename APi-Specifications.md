@@ -1,1 +1,1 @@
-* /billing/invoice 
+* [/billing/invoice : query invoices] (https://github.com/GEM-training/support-server/wiki/Invoice-API) 
